@@ -1,0 +1,19 @@
+{
+  "workflows": {
+    "daily_optimization": {
+      "enabled": true,
+      "last_run": "2025-10-03T17:18:57.617021+00:00",
+      "status": "completed"
+    },
+    "continuous_monitoring": {
+      "enabled": true,
+      "last_run": null,
+      "status": "idle"
+    },
+    "weekly_deep_analysis": {
+      "enabled": true,
+      "last_run": null,
+      "status": "idle"
+    }
+  }
+}
